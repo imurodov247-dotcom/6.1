@@ -1,0 +1,33 @@
+body{
+    background-color: rgba(212, 230, 166, 0.795);
+}
+
+h1 {
+    color: coral;
+
+    
+}
+ 
+h2 {
+    text-align: center;
+    color: coral;
+}
+
+.ramka{
+    padding: 30px;
+    border: 2px solid rgb(66, 134, 88);
+}
+.ramka1{
+    padding: 45px;
+    border: 5px solid rgb(45, 64, 13);
+    
+
+}
+
+h4{
+    text-align: center;
+}
+
+
+
+
